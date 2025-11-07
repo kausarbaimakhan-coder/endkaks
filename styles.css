@@ -1,0 +1,110 @@
+:root {
+  --primary-color: #453403;
+  --secondary-color: #faf1c8;
+  --text-color: #4a2f1d;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  background-color: var(--secondary-color);
+  color: var(--text-color);
+  margin: 0;
+}
+
+h1, h2, h3 {
+  color: var(--text-color);
+}
+
+.hero-section {
+  background: url('background.png') no-repeat center center;
+  background-size: cover;
+  min-height: 80vh;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: right;
+  padding: 1rem 3rem;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.6);
+}
+
+.footer {
+  background-color: var(--primary-color);
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+}
+
+.footer a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+#scrollTopBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  background-color: var(--primary-color);
+  color: white;
+  font-size: 25px;
+  border: none;
+  cursor: pointer;
+  display: none;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+#scrollTopBtn:hover {
+  background-color: #684c18;
+}
+
+.gallery .gallery-item {
+  cursor: pointer;
+  border-radius: 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease, opacity 0.3s ease;
+  max-width: 125px;
+}
+
+.gallery .gallery-item:hover,
+.gallery .gallery-item:focus,
+.gallery .gallery-item.active {
+  box-shadow: 0 0 15px 3px var(--primary-color);
+  opacity: 0.7;
+  outline: none;
+}
+.products-section .product-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.products-section .product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.products-section .card-img-top {
+  width: 100%;
+  height: 220px; /* фиксированная высота */
+  object-fit: cover; /* чтобы изображение вписывалось красиво */
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.col-md-4 {
+  flex: 0 0 33.3333%;
+  max-width: 33.3333%;
+}
+
